@@ -15,6 +15,4 @@
 
 * To research about two coding standards. 
 * To Decide about the Documentation Tool.
-![works division  ](https://github.com/rumman710/327_inventory_account_management/blob/main/Agenda_1.docx)
-
- 
+* ![works division  ](https://github.com/rumman710/327_inventory_account_management/blob/main/meeting%20munites.png))
