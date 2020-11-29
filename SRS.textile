@@ -1,5 +1,5 @@
-Software Requirements Specification 
-for
+*Software Requirements Specification 
+for*
 Inventory-Management-System
 
 Prepared by
