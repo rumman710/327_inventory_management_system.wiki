@@ -2,9 +2,10 @@ Date/Location: 29-November-2020, At home by Google Meet
 
 ## Information Updates/Reminders
   
-*•	The next 5-6 weeks, we are going to work on a project namely “Online Inventory and Account Management”
-*•	Everyone should be able to use git, github wiki’s, Trello, Slack and Google meet or Xoom.
-*•	Everyone wear should be safe during this Pandemic.
+•	The next 5-6 weeks, we are going to work on a project namely “Online Inventory and Account Management”
+•	Everyone should be able to use git, github wiki’s, Trello, Slack and Google meet or Xoom.
+•	Everyone wear should be safe during this Pandemic.
+* dsds
 
 ## Decisions Needed
   
