@@ -3,7 +3,9 @@ Date/Location: 6-December-2020, At home by Google Meet
 Attendees: Mosaddek Hayat Rumman (MHR), Mukaddim Bhuyan Nabil (MBN), Afsana (Afs), Sumon Mahmud(SM)
 
 Start Time: 10.30 pm
+
 End Time: 11.35 pm
+
 Duration:1hour 5minits
 # Decisions
 * PHP, MySql and Html Programming Languages are selected for the project.
