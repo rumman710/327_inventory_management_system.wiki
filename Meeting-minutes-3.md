@@ -11,9 +11,8 @@ Duration: 1hour 35 minutes
 * We decided to the rest part of the use case diagram, user story and data base schema.
 * researched to select unit testing tools.
 ### Action
-### Action 
 
-###Allocated-----------------------------------------------team Member-----------------deadline
+### Allocated--------------------------------------------team Member-----------------deadline
    1. rest part of Use case diagram, user story----------- SM, MHR-------------------9/01/2020
    2. Unit testing tool--------------------------------------MBN---------------------9/01/2020
    3. Use case details---------------------------------------Afs---------------------9/01/20201
