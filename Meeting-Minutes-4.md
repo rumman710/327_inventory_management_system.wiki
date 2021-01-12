@@ -12,7 +12,7 @@ Duration: 1hour 35 minutes
 
 ## Action
 
-### Allocated---------------------------------team Member------------deadline
+### Allocated----------------------team Member------------deadline
    1. Front End-------------------------- SM,AFS-------------------15/01/2020
    2. Back End- -------------------------MBN,MHR------------------------15/01/2020
   
