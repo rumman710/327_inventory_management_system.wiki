@@ -1,0 +1,1 @@
+![](https://github.com/rumman710/327_inventory_management_system/blob/main/Database%20Schema.PNG)
