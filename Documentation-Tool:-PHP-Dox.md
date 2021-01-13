@@ -10,5 +10,9 @@ Link: https://phpdox.net/getting-started.html
 ## Source Code Documentation Example:
 ### Source Code:
 
+![](https://github.com/rumman710/327_inventory_management_system/blob/main/documentation%20too%20for%20php.PNG)
 
+### HTML Documentation:
+
+![](https://github.com/rumman710/327_inventory_management_system/blob/main/documentation%20tool%20for%20html.PNG)
 
