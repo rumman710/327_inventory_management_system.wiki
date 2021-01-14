@@ -1,0 +1,1 @@
+[UI Design](https://github.com/rumman710/327_inventory_management_system/blob/Mukaddim-Bhuyan-Nabil/UI-design.pdf)
